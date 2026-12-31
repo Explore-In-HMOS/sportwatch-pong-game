@@ -1,6 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
 >
-> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/sportwatch-pong-game/), or [browse all samples](https://explore-in-hmos.github.io/).
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/sportwatch-pong-game/), or [browse all samples](https://explore-in-hmos.github.io/). New here? Read the [introduction article](https://medium.com/huawei-developers/600-open-source-samples-for-building-harmonyos-apps-24bbb370caf6).
 
 > **Known issue:** This app renders its UI with the Canvas component. It has been tested and runs as expected on the SportWatch emulator, but Canvas rendering does not work reliably on physical SportWatch devices.
 
